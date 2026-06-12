@@ -6,7 +6,7 @@
   <ul align="center" style="list-style: none">
     <summary>
       <h1>
-         Hi, my name is Akshay Yadav
+         Hi, my name is Akshay
       </h1>
     </summary>
   </ul>
